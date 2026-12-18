@@ -1,13 +1,12 @@
-# POFI Building Architecture Pro
+# POFI Building Architecture
 
-Premium flagship: the complete POFI Building architecture, floors, plates, agents, ports, central command, neural network and offline-first monorepo.
+Premium flagship: complete POFI building architecture, floors, plates, agents and central command.
 
 Part of the POFI ecosystem by Cyclone / DJ LOPZY. One ecosystem for DJ, producer and radio.
 
 ## Agents
 
 - `agents/building_architecture_pro.py`
-- `agents/neural_network.py`
 
 ## Run
 
